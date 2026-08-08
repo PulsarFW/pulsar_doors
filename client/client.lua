@@ -250,7 +250,7 @@ DOORS = {
 
 		local doorData = DOORS_STATE[doorId]
 		if doorData and plsr.State.flags.loggedIn then
-			if type(doorData.restricted) ~= "table" then
+			if type(doorData.restricted) ~= "table" or #doorData.restricted == 0 then
 				return true
 			end
 

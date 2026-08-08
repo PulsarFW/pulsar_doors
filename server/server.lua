@@ -403,7 +403,7 @@ function IsDoorDisabled(doorId)
 end
 
 function CheckPlayerAuth(source, doorPermissionData)
-	if type(doorPermissionData) ~= "table" then
+	if type(doorPermissionData) ~= "table" or #doorPermissionData == 0 then
 		return true
 	end
 
